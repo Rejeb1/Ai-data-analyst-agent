@@ -1,0 +1,21 @@
+order_id,order_date,region,category,product,quantity,unit_price,revenue
+1,2024-01-05,East,Electronics,Wireless Mouse,3,25.00,75.00
+2,2024-01-07,West,Electronics,USB-C Cable,10,9.50,95.00
+3,2024-01-10,East,Furniture,Office Chair,1,180.00,180.00
+4,2024-01-12,South,Electronics,Laptop Stand,2,45.00,90.00
+5,2024-01-15,West,Furniture,Standing Desk,1,320.00,320.00
+6,2024-02-02,East,Electronics,Wireless Mouse,5,25.00,125.00
+7,2024-02-04,North,Furniture,Bookshelf,2,110.00,220.00
+8,2024-02-09,South,Electronics,USB-C Cable,15,9.50,142.50
+9,2024-02-14,West,Electronics,Laptop Stand,4,45.00,180.00
+10,2024-02-20,North,Electronics,Wireless Mouse,6,25.00,150.00
+11,2024-03-01,East,Furniture,Office Chair,3,180.00,540.00
+12,2024-03-05,South,Furniture,Standing Desk,2,320.00,640.00
+13,2024-03-11,West,Electronics,Wireless Mouse,8,25.00,200.00
+14,2024-03-15,North,Electronics,USB-C Cable,20,9.50,190.00
+15,2024-03-22,East,Electronics,Laptop Stand,5,45.00,225.00
+16,2024-04-02,South,Furniture,Bookshelf,3,110.00,330.00
+17,2024-04-08,West,Furniture,Office Chair,2,180.00,360.00
+18,2024-04-13,North,Electronics,Wireless Mouse,7,25.00,175.00
+19,2024-04-19,East,Electronics,USB-C Cable,12,9.50,114.00
+20,2024-04-25,South,Electronics,Laptop Stand,3,45.00,135.00

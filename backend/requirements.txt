@@ -1,0 +1,12 @@
+fastapi>=0.115
+uvicorn[standard]>=0.34
+duckdb>=1.1
+pandas>=2.2
+sqlalchemy>=2.0
+psycopg2-binary>=2.9
+plotly>=5.24
+httpx>=0.28
+python-multipart>=0.0.20
+pydantic-settings>=2.7
+pytest>=8.3
+pyarrow>=18.0
